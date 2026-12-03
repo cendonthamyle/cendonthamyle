@@ -64,49 +64,6 @@ I've always been curious. Discovering an unfamiliar idea or finding a new way to
       </p>
     </td>
   </tr>
-  <tr>
-    <td valign="top">
-      <h3>Bayesian Optimization · Reproduction Benchmark</h3>
-      <p>
-        <img src="https://img.shields.io/badge/Optimization-722F37?style=flat-square" alt="Optimization" />
-        <img src="https://img.shields.io/badge/Reproduction-21171C?style=flat-square" alt="Reproduction benchmark" />
-        <img src="https://img.shields.io/badge/In_progress-4B303A?style=flat-square" alt="In progress" />
-      </p>
-      <p>
-        A reproduction benchmark comparing Bayesian optimization strategies
-        on published experimental datasets. The project evaluates
-        <strong>Gaussian Process and Random Forest surrogates against random search</strong>,
-        focusing on solution quality, evaluation efficiency, and reproducibility.
-      </p>
-      <p>
-        <a href="https://github.com/cendonthamyle/Bayesian_Optimization_Benchmark">
-          Explore repository ↗
-        </a>
-      </p>
-    </td>
-  </tr>
-  <tr>
-    <td valign="top">
-      <h3>Parkinson’s Data Leakage · Reproduction Study</h3>
-      <p>
-        <img src="https://img.shields.io/badge/Machine_learning-722F37?style=flat-square" alt="Machine learning" />
-        <img src="https://img.shields.io/badge/Reproduction-21171C?style=flat-square" alt="Reproduction study" />
-        <img src="https://img.shields.io/badge/In_progress-4B303A?style=flat-square" alt="In progress" />
-      </p>
-      <p>
-        A Python reproduction study investigating how data leakage affects
-        Parkinson’s disease classification from voice measurements.
-        The project compares <strong>record-wise and participant-wise evaluation</strong>
-        to examine identity confounding and improve the reliability
-        of machine learning experiments.
-      </p>
-      <p>
-        <a href="https://github.com/cendonthamyle/Parkinsons_Data_Leakage_Reproduction">
-          Explore repository ↗
-        </a>
-      </p>
-    </td>
-  </tr>
 </table>
 
 ### Languages
